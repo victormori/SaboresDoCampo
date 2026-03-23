@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores do Campo | Restaurante</title>
+    <meta name="description"
+        content="Restaurante Sabores do Campo - Tradição, ingredientes frescos e um ambiente acolhedor.">
+    <link rel="stylesheet" href="../style/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="../images/logo.png" alt="Sabores do Campo Logo" class="site-logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#cardapio">Menu</a></li>
+                <li><a href="#reserva">Reserva</a></li>
+                <li><a href="#sobre">Nossa História</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-subtitle">Sabores do Campo</h2>
+
+            <h1>Sinta no paladar a essência da fazenda.</h1>
+            <p>Tradição, ingredientes frescos e um ambiente acolhedor, tudo preparado com muito amor.</p>
+            <a href="#cardapio" class="btn">Ver Menu</a>
+        </div>
+    </section>
+
+    <!-- Seção do Cardápio com a Mesa Arrastável -->
+    <section id="cardapio" class="menu-section">
+        <div class="menu-header">
+            <h2>A mesa está posta</h2>
+            <p><strong>Arraste para os lados</strong> e <strong>clique</strong> para descobrir nossa comida.</p>
+
+            <div class="menu-tabs" style="flex-wrap: wrap;">
+                <button class="menu-tab active" data-target="food">Pratos Caipiras</button>
+                <button class="menu-tab" data-target="drink">Bebidas da Fazenda</button>
+                <button class="menu-tab" data-target="dessert">Doces da Roça</button>
+            </div>
+        </div>
+
+        <div class="table-container" id="tableContainer">
+            <div class="wooden-table" id="woodenTable">
+
+                <!-- Pratos (food-item) -->
+                <div class="dish food-item" data-title="Feijoada Caseira"
+                    data-desc="Nossa feijoada é preparada lentamente no antigo fogão a lenha da fazenda, acompanhada de arroz branco e farofa crocante."
+                    data-img="../images/feijoada.png">
+                    <div class="dish-plate"><img src="../images/feijoada.png" alt="Feijoada Caseira"></div>
+                    <div class="dish-info">
+                        <h3>Feijoada Caseira</h3>
+                        <p>Feita no fogão a lenha</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish food-item" data-title="Carne de Panela"
+                    data-desc="Um clássico reconfortante: acém assado lentamente marinado com ervas aromáticas, desmanchando na boca."
+                    data-img="../images/carne.png">
+                    <div class="dish-plate"><img src="../images/carne.png" alt="Carne de Panela"></div>
+                    <div class="dish-info">
+                        <h3>Carne de Panela</h3>
+                        <p>Com batatas rústicas</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish food-item" data-title="Frango Caipira"
+                    data-desc="Frango caipira dourado cozido com quiabos macios em um molho escuro incrivelmente saboroso."
+                    data-img="../images/frango.png">
+                    <div class="dish-plate"><img src="../images/frango.png" alt="Frango Caipira"></div>
+                    <div class="dish-info">
+                        <h3>Frango Caipira</h3>
+                        <p>Clássico da roça</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish food-item" data-title="Salada da Fazenda"
+                    data-desc="Um mix vibrante de folhas frescas, tomates doces, e um leve toque de azeite temperado com ervas da casa."
+                    data-img="../images/salada.png">
+                    <div class="dish-plate"><img src="../images/salada.png" alt="Salada da Fazenda"></div>
+                    <div class="dish-info">
+                        <h3>Salada da Fazenda</h3>
+                        <p>Folhas frescas e tomate</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish food-item" data-title="Feijão Tropeiro"
+                    data-desc="Mistura icônica de feijão, farinha de mandioca, linguiça, ovos, torresmo, couve, alho e cebola."
+                    data-img="../images/tropeiro.png">
+                    <div class="dish-plate"><img src="../images/tropeiro.png" alt="Feijão Tropeiro"></div>
+                    <div class="dish-info">
+                        <h3>Feijão Tropeiro</h3>
+                        <p>Com torresmo e couve</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish food-item" data-title="Canjiquinha com Costelinha"
+                    data-desc="Prato reconfortante feito com quirera de milho amarela brilhante e costelinha de porco derretendo."
+                    data-img="../images/canjiquinha.png">
+                    <div class="dish-plate"><img src="../images/canjiquinha.png" alt="Canjiquinha com Costelinha"></div>
+                    <div class="dish-info">
+                        <h3>Canjiquinha</h3>
+                        <p>Com costelinha de porco</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish food-item" data-title="Arroz Carreteiro"
+                    data-desc="Arroz caipira bem temperado, preparado com carne seca (charque), linguiça e ervas fresquinhas da nossa horta."
+                    data-img="../images/carreteiro.png">
+                    <div class="dish-plate"><img src="../images/carreteiro.png" alt="Arroz Carreteiro"></div>
+                    <div class="dish-info">
+                        <h3>Arroz Carreteiro</h3>
+                        <p>Com carne de sol e linguiça</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish food-item" data-title="Suã com Arroz"
+                    data-desc="A suã (espinhaço do porco) refogada pacientemente com temperos caseiros, servida misturada no arroz."
+                    data-img="../images/sua.png">
+                    <div class="dish-plate"><img src="../images/sua.png" alt="Suã com Arroz"></div>
+                    <div class="dish-info">
+                        <h3>Suã com Arroz</h3>
+                        <p>Espinhaço refogado</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish food-item" data-title="Feijão de Corda com Maxixe"
+                    data-desc="Nosso feijão fresco, colhido na roça, cozido vagarosamente com maxixe, pimentões e aquele sabor inconfundível do campo."
+                    data-img="../images/feijao_corda.png">
+                    <div class="dish-plate"><img src="../images/feijao_corda.png" alt="Feijão com Maxixe"></div>
+                    <div class="dish-info">
+                        <h3>Feijão com Maxixe</h3>
+                        <p>Feijão de corda fresco</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish food-item" data-title="Carne de Lata"
+                    data-desc="Carne de porco frita na própria banha e armazenada no recipiente rústico para conservação excepcional do sabor."
+                    data-img="../images/carne_lata.png">
+                    <div class="dish-plate"><img src="../images/carne_lata.png" alt="Carne de Lata"></div>
+                    <div class="dish-info">
+                        <h3>Carne de Lata</h3>
+                        <p>Macia e conservada na banha</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish food-item" data-title="Polenta Mole com Molho"
+                    data-desc="Prato de influência italiana com polenta de milho extremamente cremosa e um molho de galinha caipira rico e aromático."
+                    data-img="../images/polenta.png">
+                    <div class="dish-plate"><img src="../images/polenta.png" alt="Polenta Mole"></div>
+                    <div class="dish-info">
+                        <h3>Polenta Mole</h3>
+                        <p>Com molho de galinha rústico</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <!-- BEBIDAS (drink-item, por padrão ocultas) -->
+                ... <div class="dish drink-item" style="display: none;" data-title="Cachaça Envelhecida"
+                    data-desc="Cachaça artesanal da fazenda, envelhecida por 5 anos em tonéis de carvalho. Sabor marcante amadeirado."
+                    data-img="../images/cachaca.png">
+                    <div class="dish-plate"><img src="../images/cachaca.png" alt="Cachaça Artesanal"></div>
+                    <div class="dish-info">
+                        <h3>Cachaça Artesanal</h3>
+                        <p>Envelhecida no carvalho</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish drink-item" style="display: none;" data-title="Suco de Milho Verde"
+                    data-desc="Cremoso e refrescante, batido bem gelado na hora com milho colhido fresquinho da roça."
+                    data-img="../images/suco_milho.png">
+                    <div class="dish-plate"><img src="../images/suco_milho.png" alt="Suco de Milho Verde"></div>
+                    <div class="dish-info">
+                        <h3>Suco de Milho</h3>
+                        <p>Batido na hora, cremoso</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish drink-item" style="display: none;" data-title="Caipirinha Rústica"
+                    data-desc="A autêntica caipirinha com limão cravo colhido no quintal, açúcar mascavo e nossa cachaça da casa."
+                    data-img="../images/caipirinha.png">
+                    <div class="dish-plate"><img src="../images/caipirinha.png" alt="Caipirinha Rústica"></div>
+                    <div class="dish-info">
+                        <h3>Caipirinha Rústica</h3>
+                        <p>Com limão cravo colonial</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish drink-item" style="display: none;" data-title="Caldo de Cana"
+                    data-desc="Moído fresquinho na nossa própria engenhoca, servido estupidamente gelado com um toque de limão galego."
+                    data-img="../images/caldo_cana.png">
+                    <div class="dish-plate"><img src="../images/caldo_cana.png" alt="Caldo de Cana"></div>
+                    <div class="dish-info">
+                        <h3>Caldo de Cana</h3>
+                        <p>Moído na hora na garapeira</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish drink-item" style="display: none;" data-title="Café Coado na Hora"
+                    data-desc="Nossos melhores grãos torrados a lenha e coados na hora na sua mesa no autêntico coador de pano."
+                    data-img="../images/cafe_coado.png">
+                    <div class="dish-plate"><img src="../images/cafe_coado.png" alt="Café Coado na Hora"></div>
+                    <div class="dish-info">
+                        <h3>Café Coado na Hora</h3>
+                        <p>Torra a lenha, coador de pano</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish drink-item" style="display: none;" data-title="Vinho Colonial"
+                    data-desc="Vinho tinto colonial da casa, elaborado de forma tradicional. Harmoniza maravilhosamente bem com nossas carnes e queijos."
+                    data-img="../images/vinho.png">
+                    <div class="dish-plate"><img src="../images/vinho.png" alt="Vinho Colonial"></div>
+                    <div class="dish-info">
+                        <h3>Vinho Colonial</h3>
+                        <p>Tinto encorpado da casa</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish drink-item" style="display: none;" data-title="Chimarrão"
+                    data-desc="O tradicional mate amargo gaúcho, servido quente e espumante na clássica cuia de porongo, ideal para acompanhar uma boa prosa."
+                    data-img="../images/chimarrao.png">
+                    <div class="dish-plate"><img src="../images/chimarrao.png" alt="Chimarrão Gaúcho"></div>
+                    <div class="dish-info">
+                        <h3>Chimarrão</h3>
+                        <p>Tradição na cuia de porongo</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish drink-item" style="display: none;" data-title="Cerveja Artesanal"
+                    data-desc="Cerveja rústica produzida na região com água da bica, puro malte e servida estupidamente gelada."
+                    data-img="../images/cerveja.png">
+                    <div class="dish-plate"><img src="../images/cerveja.png" alt="Cerveja Artesanal"></div>
+                    <div class="dish-info">
+                        <h3>Cerveja Artesanal</h3>
+                        <p>Puro malte da região</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish drink-item" style="display: none;" data-title="Suco de Laranja"
+                    data-desc="Suco 100% natural e refrescante, espremido na hora com as laranjas mais maduras e doces do nosso pomar."
+                    data-img="../images/suco_laranja.png">
+                    <div class="dish-plate"><img src="../images/suco_laranja.png" alt="Suco de Laranja"></div>
+                    <div class="dish-info">
+                        <h3>Suco de Laranja</h3>
+                        <p>Do nosso pomar, 100% natural</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish drink-item" style="display: none;" data-title="Suco de Uva"
+                    data-desc="Autêntico suco de uva integral e colonial, denso, encorpado e docinho, extraído direto das nossas parreiras locais."
+                    data-img="../images/suco_uva.png">
+                    <div class="dish-plate"><img src="../images/suco_uva.png" alt="Suco de Uva"></div>
+                    <div class="dish-info">
+                        <h3>Suco de Uva</h3>
+                        <p>Integral e encorpado</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish drink-item" style="display: none;" data-title="Suco de Acerola"
+                    data-desc="Suco natural de acerola fresquinha, batido na hora com muito gelo. Uma explosão rústica de sabor e vitamina C."
+                    data-img="../images/suco_acerola.png">
+                    <div class="dish-plate"><img src="../images/suco_acerola.png" alt="Suco de Acerola"></div>
+                    <div class="dish-info">
+                        <h3>Suco de Acerola</h3>
+                        <p>Refrescante e cheio de vitamina</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish drink-item" style="display: none;" data-title="Limonada da Horta"
+                    data-desc="A clássica limonada suíça muito gelada, feita com limões galegos e um toque especial de hortelã amassada da nossa horta."
+                    data-img="../images/limonada.png">
+                    <div class="dish-plate"><img src="../images/limonada.png" alt="Limonada da Horta"></div>
+                    <div class="dish-info">
+                        <h3>Limonada da Horta</h3>
+                        <p>Limão galego com hortelã</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <!-- SOBREMESAS (dessert-item, por padrão ocultas) -->
+                <div class="dish dessert-item" style="display: none;" data-title="Doce de Leite na Palha"
+                    data-desc="Puro doce de leite caseiro, apurado no tacho de cobre ao longo de horas e servido tradicionalmente na palha."
+                    data-img="../images/doce_leite.png">
+                    <div class="dish-plate"><img src="../images/doce_leite.png" alt="Doce de Leite"></div>
+                    <div class="dish-info">
+                        <h3>Doce de Leite</h3>
+                        <p>No tacho de cobre, cremoso</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish dessert-item" style="display: none;" data-title="Goiabada com Queijo"
+                    data-desc="A clássica e divina goiabada cascão em pedaços firmes acompanhada de fatias generosas do nosso autêntico queijo Minas fresco."
+                    data-img="../images/goiabada.png">
+                    <div class="dish-plate"><img src="../images/goiabada.png" alt="Goiabada Cascão"></div>
+                    <div class="dish-info">
+                        <h3>Goiabada Cascão</h3>
+                        <p>Com queijo Minas fresco</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish dessert-item" style="display: none;" data-title="Pudim de Fazenda"
+                    data-desc="Aquele pudim de leite caseiro furadinho, derretendo na boca, banhado em uma calda de caramelo dourada e irresistível."
+                    data-img="../images/pudim.png">
+                    <div class="dish-plate"><img src="../images/pudim.png" alt="Pudim Caseiro"></div>
+                    <div class="dish-info">
+                        <h3>Pudim de Fazenda</h3>
+                        <p>Furadinho e no capricho</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish dessert-item" style="display: none;" data-title="Arroz Doce Cremoso"
+                    data-desc="Arroz doce caipira de densidade incrivelmente cremosa, polvilhado generosamente com canela em pó e perfumado com cravo da índia."
+                    data-img="../images/arroz_doce.png">
+                    <div class="dish-plate"><img src="../images/arroz_doce.png" alt="Arroz Doce"></div>
+                    <div class="dish-info">
+                        <h3>Arroz Doce</h3>
+                        <p>Cremoso com canela e cravo</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish dessert-item" style="display: none;" data-title="Cocada Queimada"
+                    data-desc="Cocada artesanal queimadinha e assada no forno a lenha, criando uma casquinha crocante por fora e maciez úmida por dentro."
+                    data-img="../images/cocada.png">
+                    <div class="dish-plate"><img src="../images/cocada.png" alt="Cocada Queimada"></div>
+                    <div class="dish-info">
+                        <h3>Cocada Queimada</h3>
+                        <p>Assada no forno a lenha</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish dessert-item" style="display: none;" data-title="Doce de Abóbora"
+                    data-desc="Nosso doce de abóbora mais rústico, feito em pedaços brilhantes mergulhados na própria calda e misturados com flocos de côco ralado."
+                    data-img="../images/doce_abobora.png">
+                    <div class="dish-plate"><img src="../images/doce_abobora.png" alt="Doce de Abóbora"></div>
+                    <div class="dish-info">
+                        <h3>Doce de Abóbora</h3>
+                        <p>Com côco na calda doce</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+                <div class="dish dessert-item" style="display: none;" data-title="Bolo de Fubá Quentinho"
+                    data-desc="Aquele bolo de fubá fofinho da casa da avó, assado hoje cedo com toques de erva doce. Combinação perfeita com o nosso café."
+                    data-img="../images/bolo_fuba.png">
+                    <div class="dish-plate"><img src="../images/bolo_fuba.png" alt="Bolo de Fubá"></div>
+                    <div class="dish-info">
+                        <h3>Bolo de Fubá</h3>
+                        <p>Quentinho, com erva doce</p>
+                        <div class="click-hint">Clique para detalhes</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="swipe-hint"><span>&larr; Arraste a mesa &rarr;</span></div>
+        </div>
+    </section>
+
+    <!-- Modal do Prato -->
+    <div id="dishModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <img id="modalImg" class="modal-img" src="" alt="Prato no Modal">
+            <h3 id="modalTitle" class="modal-title">Nome do Prato</h3>
+            <p id="modalDesc" class="modal-desc">Descrição completa do prato.</p>
+        </div>
+    </div>
+
+    <!-- Seção de Reserva de Mesa -->
+    <section id="reserva" class="reservation-section">
+        <div class="reserva-container">
+            <h2>Reserve a sua Mesa</h2>
+            <p>Garanta o seu lugar na nossa fazenda e venha saborear os melhores pratos em família.</p>
+            <form class="reserva-form"
+                onsubmit="event.preventDefault(); alert('Sua reserva foi enviada com sucesso! Nossa equipe entrará em contato para confirmar.');">
+                <div class="input-group">
+                    <input type="text" placeholder="Seu Nome Completo" required>
+                    <input type="tel" placeholder="Telefone / WhatsApp" required>
+                </div>
+                <div class="input-group">
+                    <input type="date" required>
+                    <input type="time" required>
+                    <input type="number" placeholder="Pessoas" min="1" max="20" required>
+                </div>
+                <button type="submit" class="btn btn-block">Confirmar Reserva</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Seção Sobre a Experiência e Digital -->
+    <section id="sobre" class="experience-section">
+        <div class="experience-content">
+            <h2>Nossa História & Atmosfera</h2>
+            <p>Somos uma família apaixonada por comida boa e momentos felizes. O Sabores do Campo nasceu com o propósito
+                de trazer o sabor da fazenda para o seu prato.</p>
+            <p>Nosso ambiente rústico foi preparado para receber desde famílias até turistas que buscam a verdadeira
+                essência da nossa gastronomia local.</p>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <div class="footer-content">
+            <div class="contact-info">
+                <h3>Visite-nos</h3>
+                <p>Estrada da Saudade, km 12 - Zona Rural</p>
+                <p>Aberto de Terça a Domingo</p>
+                <p>Email: contato@saboresdocampo.com</p>
+            </div>
+            <div class="marketing-note">
+                <h3>Nos Encontre</h3>
+                <p>Preparados para receber turistas! Deixe sua avaliação de <span style="color:#FFD700;">★ 5
+                        estrelas</span> no Google Maps e nos acompanhe nas redes sociais.</p>
+                <div class="social-links">
+                    <button class="social-btn">Instagram</button>
+                    <button class="social-btn">Google Maps</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sabores do Campo. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts/script.js"></script>
+</body>
+
+</html>

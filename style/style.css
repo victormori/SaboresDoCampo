@@ -1,0 +1,638 @@
+/* Resets and Variables */
+:root {
+    --primary-color: #314227;
+    /* Verde rústico escuro */
+    --secondary-color: #4A3525;
+    /* Marrom madeira */
+    --accent-color: #B56033;
+    /* Terracota rústico */
+    --bg-color: #F4EFE6;
+    /* Creme quente */
+    --text-color: #2D241E;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-color);
+    background-image: url('https://www.transparenttextures.com/patterns/rice-paper-2.png');
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Header & Nav */
+header {
+    background: transparent;
+    padding: 1.5rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.site-logo {
+    height: 90px;
+    width: auto;
+    border-radius: 50%;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.6));
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2.5rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #F4EFE6;
+    font-weight: 400;
+    transition: color 0.3s;
+    font-size: 1.1rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+nav a:hover {
+    color: var(--accent-color);
+}
+
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    background-color: #211510;
+    background-image: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.03) 0%, rgba(0, 0, 0, 0.6) 100%), url('https://www.transparenttextures.com/patterns/wood-pattern.png');
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #F4EFE6;
+    padding: 120px 20px 80px;
+    border-bottom: 8px solid var(--secondary-color);
+}
+
+.hero-content {
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-subtitle {
+    font-family: var(--font-heading);
+    font-size: 2.8rem;
+    color: #D2A878;
+    margin-bottom: 1rem;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-family: var(--font-heading);
+    font-size: 5rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 3px 4px 10px rgba(0, 0, 0, 0.6);
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+    max-width: 700px;
+    color: #DFD5C6;
+}
+
+.btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background-color: var(--accent-color);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 1.15rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: background-color 0.3s, transform 0.2s;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #944A24;
+    transform: translateY(-2px);
+}
+
+/* Menu Section (Mesa) */
+.menu-section {
+    padding: 5rem 0 0 0;
+    overflow: hidden;
+    text-align: center;
+}
+
+.menu-header {
+    margin-bottom: 2.5rem;
+    padding: 0 20px;
+}
+
+.menu-header h2 {
+    font-family: var(--font-heading);
+    font-size: 3.2rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.menu-header p {
+    font-size: 1.15rem;
+    color: var(--secondary-color);
+    font-weight: 500;
+}
+
+/* Menu Tabs (Toggle Foods / Drinks) */
+.menu-tabs {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.menu-tab {
+    padding: 12px 35px;
+    background-color: transparent;
+    border: 2px solid var(--secondary-color);
+    color: var(--secondary-color);
+    font-weight: 600;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: var(--font-body);
+}
+
+.menu-tab.active {
+    background-color: var(--secondary-color);
+    color: #F4EFE6;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.menu-tab:hover:not(.active) {
+    background-color: rgba(74, 53, 37, 0.1);
+}
+
+/* Fundo da Mesa */
+.table-container {
+    width: 100%;
+    height: 520px;
+    overflow: hidden;
+    background-color: #3E2723;
+    background-image: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.04) 0%, rgba(0, 0, 0, 0.5) 100%), url('https://www.transparenttextures.com/patterns/wood-pattern.png');
+    cursor: grab;
+    position: relative;
+    box-shadow: inset 0 20px 40px rgba(0, 0, 0, 0.7), inset 0 -20px 40px rgba(0, 0, 0, 0.7);
+    border-top: 8px solid var(--secondary-color);
+    border-bottom: 8px solid var(--secondary-color);
+    transition: opacity 0.4s ease;
+    /* For fading between food and drinks */
+}
+
+.table-container:active {
+    cursor: grabbing;
+}
+
+.wooden-table {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    padding: 0 50vw;
+    height: 100%;
+    width: max-content;
+    will-change: transform;
+    user-select: none;
+}
+
+.dish {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    transform: translateY(15px);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.dish:active {
+    transform: translateY(15px) scale(0.98);
+}
+
+.dish-plate {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: #000;
+    box-shadow: 8px 12px 25px rgba(0, 0, 0, 0.8), -4px 4px 12px rgba(0, 0, 0, 0.5), inset 0 -5px 15px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    pointer-events: none;
+}
+
+.table-container:not(.active) .dish:hover .dish-plate {
+    transform: scale(1.06) rotate(3deg);
+}
+
+.dish-plate img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.dish-info {
+    margin-top: 25px;
+    background: rgba(244, 239, 230, 0.95);
+    padding: 12px 20px;
+    border-radius: 4px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    position: relative;
+    pointer-events: none;
+    width: 220px;
+    border: 2px solid var(--secondary-color);
+}
+
+.dish-info::before {
+    content: '';
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 0 10px 10px 10px;
+    border-style: solid;
+    border-color: transparent transparent var(--secondary-color) transparent;
+}
+
+.dish-info::after {
+    content: '';
+    position: absolute;
+    top: -9px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 0 9px 9px 9px;
+    border-style: solid;
+    border-color: transparent transparent rgba(244, 239, 230, 0.95) transparent;
+}
+
+.dish-info h3 {
+    font-family: var(--font-heading);
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    margin-bottom: 3px;
+}
+
+.dish-info p {
+    font-size: 0.85rem;
+    color: var(--secondary-color);
+    font-weight: 500;
+}
+
+.click-hint {
+    margin-top: 6px;
+    font-size: 0.75rem;
+    color: var(--accent-color);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.swipe-hint {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(244, 239, 230, 0.9);
+    color: var(--secondary-color);
+    padding: 6px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+    pointer-events: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    animation: bounce 2s infinite;
+    border: 1px solid var(--secondary-color);
+    font-size: 0.9rem;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translate(-50%, 0);
+    }
+
+    50% {
+        transform: translate(-50%, -4px);
+    }
+}
+
+/* Modal CSS */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(45, 36, 30, 0.85);
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.modal.show {
+    display: flex;
+    opacity: 1;
+}
+
+.modal-content {
+    background-color: var(--bg-color);
+    background-image: url('https://www.transparenttextures.com/patterns/rice-paper-2.png');
+    padding: 25px 25px 35px;
+    border-radius: 6px;
+    max-width: 340px;
+    width: 90%;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+    border: 3px solid var(--secondary-color);
+    transform: translateY(15px);
+    transition: transform 0.2s ease;
+}
+
+.modal.show .modal-content {
+    transform: translateY(0);
+}
+
+.close-btn {
+    color: var(--secondary-color);
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 1.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.close-btn:hover {
+    color: var(--accent-color);
+}
+
+.modal-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    border: 4px solid var(--secondary-color);
+    margin: 0 auto 15px;
+}
+
+.modal-title {
+    font-family: var(--font-heading);
+    color: var(--primary-color);
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.modal-desc {
+    font-size: 0.95rem;
+    color: var(--text-color);
+    line-height: 1.5;
+}
+
+/* Nova Seção de Reserva */
+.reservation-section {
+    padding: 6rem 5%;
+    background-color: var(--secondary-color);
+    background-image: radial-gradient(circle at center, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.6) 100%), url('https://www.transparenttextures.com/patterns/wood-pattern.png');
+    color: #F4EFE6;
+    display: flex;
+    justify-content: center;
+}
+
+.reserva-container {
+    max-width: 700px;
+    width: 100%;
+    background: rgba(33, 23, 18, 0.9);
+    padding: 3rem;
+    border-radius: 6px;
+    border: 1px solid #7B563F;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+.reserva-container h2 {
+    font-family: var(--font-heading);
+    font-size: 2.8rem;
+    color: var(--accent-color);
+    margin-bottom: 1rem;
+}
+
+.reserva-container p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: #E2D7C1;
+}
+
+.reserva-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    gap: 20px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #5d4037;
+    color: #F4EFE6;
+    font-size: 1.05rem;
+    border-radius: 4px;
+    font-family: var(--font-body);
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.input-group input::placeholder {
+    color: #A69B8B;
+}
+
+.input-group input::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    opacity: 0.6;
+}
+
+.btn-block {
+    width: 100%;
+    margin-top: 10px;
+    padding: 18px;
+    font-size: 1.2rem;
+}
+
+/* Experience Section */
+.experience-section {
+    padding: 6rem 5%;
+    text-align: center;
+}
+
+.experience-content {
+    max-width: 800px;
+    margin: 0 auto;
+    background: transparent;
+    padding: 20px;
+}
+
+.experience-content h2 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+.experience-content p {
+    font-size: 1.15rem;
+    margin-bottom: 1.2rem;
+    color: var(--secondary-color);
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: #E2D7C1;
+    padding: 4rem 5% 2rem;
+    border-top: 4px solid var(--secondary-color);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-bottom: 1px solid rgba(244, 239, 230, 0.1);
+    padding-bottom: 2.5rem;
+}
+
+.footer-content h3 {
+    font-family: var(--font-heading);
+    margin-bottom: 1.2rem;
+    color: #F4EFE6;
+    font-size: 1.5rem;
+}
+
+.social-links {
+    margin-top: 1.5rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.social-btn {
+    padding: 10px 20px;
+    background: transparent;
+    border: 1px solid #E2D7C1;
+    color: #E2D7C1;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    font-family: var(--font-body);
+    transition: background 0.3s, color 0.3s, transform 0.2s;
+}
+
+.social-btn:hover {
+    background: #E2D7C1;
+    color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    header {
+        position: relative;
+        background: var(--primary-color);
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .hero {
+        padding-top: 40px;
+        min-height: 60vh;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+
+    .input-group {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .table-container {
+        height: 450px;
+    }
+
+    .dish-plate {
+        width: 220px;
+        height: 220px;
+    }
+
+    .wooden-table {
+        gap: 60px;
+    }
+
+    .hero-subtitle {
+        font-size: 2rem;
+    }
+
+    .menu-tabs {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .menu-tab {
+        width: 80%;
+    }
+}
